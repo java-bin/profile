@@ -210,11 +210,15 @@ export const certification = {
 	title: emoji("Certification"),
 	lists: [
         {
+            title: "📜 ADsP ",
+            desc: "(2026.08)"
+        },
+        {
             title: "🇯🇵 JLPT N2 ",
             desc: "(2025.08)"
         },
         {
-            title: "💻 SQLD ",
+            title: "📜 SQLD ",
             desc: "(2025.06)"
         },
         {
@@ -222,7 +226,7 @@ export const certification = {
             desc: "(2025.01)"
         },
 		{
-            title: "💻 정보처리기사 ",
+            title: "📜 정보처리기사 ",
             desc: "(2019.11)"
         },
         {
@@ -239,11 +243,11 @@ export const certification = {
             desc: "(2014.09)"
         },
         {
-            title: "💻 전산회계 1급",
+            title: "📜 전산회계 1급",
             desc: "(2014.04)"
         },
         {
-            title: "💻 MOS MASTER",
+            title: "📜 MOS MASTER",
             desc: "(2013.03)"
         },
         {
