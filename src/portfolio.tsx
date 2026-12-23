@@ -75,9 +75,14 @@ export const experience = {
 	title: "Projects",
 	lists: [
         {
+            role: "Next-Generation OnBid Project",
+            company: "i-bms / NDS",
+            date: "2025.04 ~ 2026.05"
+        },
+        {
             role: "Wave Autoscale Develop With Go",
             company: "STCLab",
-            date: "2024.07 ~ present"
+            date: "2024.07 ~ 2025.01"
         },
 		{
             role: "CONTRABASS Develop With Openstack",
@@ -209,8 +214,12 @@ export const blogs = {
 export const certification = {
 	title: emoji("Certification"),
 	lists: [
+         {
+            title: "🪪 CPPG ",
+            desc: "(2026.12)"
+        },
         {
-            title: "📜 ADsP ",
+            title: "🪪 ADsP ",
             desc: "(2026.08)"
         },
         {
@@ -218,7 +227,7 @@ export const certification = {
             desc: "(2025.08)"
         },
         {
-            title: "📜 SQLD ",
+            title: "🪪 SQLD ",
             desc: "(2025.06)"
         },
         {
@@ -226,7 +235,7 @@ export const certification = {
             desc: "(2025.01)"
         },
 		{
-            title: "📜 정보처리기사 ",
+            title: "🪪 정보처리기사 ",
             desc: "(2019.11)"
         },
         {
@@ -243,11 +252,11 @@ export const certification = {
             desc: "(2014.09)"
         },
         {
-            title: "📜 전산회계 1급",
+            title: "🪪 전산회계 1급",
             desc: "(2014.04)"
         },
         {
-            title: "📜 MOS MASTER",
+            title: "🪪 MOS MASTER",
             desc: "(2013.03)"
         },
         {
